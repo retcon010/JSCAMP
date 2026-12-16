@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>DevJobs - Detalles del empleo</title>
+    <link rel="stylesheet" href="../../public/css/style.css?v=3">
+    <link rel="icon" type="image/svg+xml" href="../../public/img/code.svg">
+</head>
+
+<body class="jobs-page">
+    <!-- CABECERA -->
+    <header class="site-header">
+        <div class="logo">
+            <img class="logito" src="../../public/img/code.svg" alt="Código">
+            <a href="../../public/index.html">DevJobs</a>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#">Buscar</a></li>
+                <li><a href="../layouts/empleos.html">Empleos</a></li>
+                <li><a href="#">Empresas</a></li>
+                <li><a href="#">Salarios</a></li>
+            </ul>
+        </nav>
+
+        <div class="user-actions">
+            <button class="btn-secondary">publicar empleo</button>
+            <button class="btn-primary">Iniciar sesión</button>
+            <button class="theme-toggle" type="button" aria-label="Activar modo oscuro" aria-pressed="false">
+                <span aria-hidden="true">☾</span>
+            </button>
+            <devjobs-avatar src="https://unavatar.io/github/retcon010" alt="Retcon010"></devjobs-avatar>
+        </div>
+    </header>
+    
+    <!-- CONTENIDO -->
+    <main class="jobs-main job-detail-main" aria-live="polite" aria-busy="true">
+        <p class="job-detail-message" role="status">Cargando oferta...</p>
+    </main>
+
+    <script type="module" src="../../public/js/main.js"></script>
+    <script type="module" src="../../public/js/detalles.js"></script>
+</body>
+</html>

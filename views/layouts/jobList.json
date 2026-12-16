@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "titulo": "Ingeniero de Software",
+    "empresa": "Tech Solutions Inc.",
+    "ubicacion": "Remoto",
+    "descripcion": "Buscamos un ingeniero de software con experiencia en desarrollo web y conocimientos en JavaScript, React y Node.js...",
+    "data": {
+      "technology": ["JavaScript", "React", "Node.js"],
+      "modalidad": "Remoto",
+      "nivel": "Senior"
+    },
+    "responsabilidades": [
+      "Diseñar, desarrollar y mantener aplicaciones web utilizando tecnologías modernas.",
+      "Colaborar con equipos de producto y diseño para definir y entregar nuevas características.",
+      "Escribir código limpio, eficiente y bien documentado.",
+      "Realizar revisiones de código y proporcionar retroalimentación constructiva al equipo."
+    ],
+    "requisitos": [
+      "Licenciatura en Informática o campo relacionado.",
+      "Mínimo de 3 años de experiencia en desarrollo de software.",
+      "Experiencia con JavaScript moderno y frameworks como React o Node.js.",
+      "Familiaridad con metodologías ágiles y control de versiones (Git)."
+    ],
+    "acercaEmpresa": "Tech Solutions Inc. es una empresa de tecnología enfocada en crear soluciones web escalables para clientes globales, fomentando un entorno remoto colaborativo y de aprendizaje continuo."
+  },
+  {
+    "id": 2,
+    "titulo": "Analista de Datos",
+    "empresa": "Data Driven Co.",
+    "ubicacion": "Ciudad de México",
+    "descripcion": "Buscamos un analista de datos que convierta información compleja en hallazgos claros para apoyar las decisiones de negocio.",
+    "data": {
+      "technology": "SQL, Python, Power BI",
+      "modalidad": "Híbrido",
+      "nivel": "Intermedio"
+    },
+    "responsabilidades": [
+      "Recopilar, limpiar y analizar datos provenientes de distintas fuentes.",
+      "Crear informes y paneles interactivos para comunicar resultados.",
+      "Identificar tendencias y oportunidades a partir del análisis de datos.",
+      "Colaborar con los equipos de producto y negocio para definir métricas."
+    ],
+    "requisitos": [
+      "Experiencia trabajando con SQL y bases de datos relacionales.",
+      "Conocimientos de Python para análisis y automatización de datos.",
+      "Manejo de herramientas de visualización como Power BI o Tableau.",
+      "Capacidad para explicar hallazgos técnicos de forma clara."
+    ],
+    "acercaEmpresa": "Data Driven Co. ayuda a empresas de distintos sectores a tomar decisiones informadas mediante analítica, visualización y soluciones de datos."
+  },
+  {
+    "id": 3,
+    "titulo": "Desarrollador de Aplicaciones Móviles",
+    "empresa": "Mobile Apps Ltd.",
+    "ubicacion": "Guadalajara",
+    "descripcion": "Buscamos un desarrollador móvil para crear aplicaciones intuitivas y confiables para dispositivos iOS y Android.",
+    "data": {
+      "technology": "Swift, Kotlin, Flutter",
+      "modalidad": "Híbrido",
+      "nivel": "Intermedio"
+    },
+    "responsabilidades": [
+      "Desarrollar y mantener funcionalidades para aplicaciones móviles.",
+      "Colaborar con diseño y producto para implementar interfaces accesibles.",
+      "Integrar servicios y APIs en las aplicaciones.",
+      "Probar, depurar y mejorar el rendimiento en distintos dispositivos."
+    ],
+    "requisitos": [
+      "Experiencia desarrollando aplicaciones para iOS o Android.",
+      "Conocimientos de Swift, Kotlin o algún framework multiplataforma.",
+      "Familiaridad con APIs REST, Git y pruebas de software.",
+      "Atención al detalle y capacidad para colaborar en equipo."
+    ],
+    "acercaEmpresa": "Mobile Apps Ltd. es un estudio de desarrollo que crea productos móviles para empresas y usuarios de toda Latinoamérica."
+  },
+  {
+    "id": 4,
+    "titulo": "Ingeniero de DevOps",
+    "empresa": "Cloud Services SA",
+    "ubicacion": "Remoto",
+    "descripcion": "Buscamos un ingeniero de DevOps que ayude a automatizar despliegues y mantener servicios en la nube seguros y disponibles.",
+    "data": {
+      "technology": "AWS, Docker, Kubernetes, GitHub Actions",
+      "modalidad": "Remoto",
+      "nivel": "Senior"
+    },
+    "responsabilidades": [
+      "Diseñar y mantener infraestructura escalable en la nube.",
+      "Automatizar procesos de integración y despliegue continuo.",
+      "Supervisar servicios y responder a incidentes de disponibilidad.",
+      "Colaborar con desarrollo para mejorar la seguridad y confiabilidad."
+    ],
+    "requisitos": [
+      "Experiencia con proveedores cloud como AWS, Azure o Google Cloud.",
+      "Conocimientos de contenedores y orquestación con Docker y Kubernetes.",
+      "Experiencia configurando pipelines de CI/CD e infraestructura como código.",
+      "Manejo de Linux, redes y prácticas de seguridad en la nube."
+    ],
+    "acercaEmpresa": "Cloud Services SA diseña y opera plataformas en la nube para organizaciones que necesitan servicios digitales confiables y escalables."
+  }
+]

@@ -5,8 +5,8 @@
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
 	<title>TechJobs - Empleos</title>
-    <link rel="stylesheet" href="../../public/css/style.css">
-    <link rel="icon" type="image/svg+xml" href="../public/img/code.svg" style="color: white;">
+    <link rel="stylesheet" href="../../public/css/style.css?v=3">
+    <link rel="icon" type="image/svg+xml" href="../../public/img/code.svg">
 </head>
 
 <body class="jobs-page">
@@ -31,9 +31,11 @@
             <button class="theme-toggle" type="button" aria-label="Activar modo oscuro" aria-pressed="false">
                 <span aria-hidden="true">☾</span>
             </button>
+            <devjobs-avatar src="https://unavatar.io/github/retcon010" alt="Retcon010"></devjobs-avatar>
         </div>
     </header>
 
+    <!-- CONTENIDO -->
     <main class="jobs-main">
         <section class="jobs-hero">
             <h1>Encuentra tu próximo trabajo</h1>
@@ -48,49 +50,99 @@
             </form>
 
             <div class="job-filters" aria-label="Filtros de empleos">
-                <button type="button">Tecnología <span aria-hidden="true">⌄</span></button>
-                <button type="button">Ubicación <span aria-hidden="true">⌄</span></button>
-                <button type="button">Tipo de contrato <span aria-hidden="true">⌄</span></button>
-                <button type="button">Nivel de experiencia <span aria-hidden="true">⌄</span></button>
+                <div class="custom-select" data-select="technology">
+                    <button class="custom-select-trigger" type="button" role="combobox" aria-haspopup="listbox" aria-expanded="false" aria-controls="technology-options" aria-label="Tecnología">
+                        <span class="custom-select-value"></span>
+                        <svg aria-hidden="true" viewBox="0 0 16 16"><path d="m4 6 4 4 4-4"/></svg>
+                    </button>
+                    <ul class="custom-select-menu" id="technology-options" role="listbox" aria-label="Tecnología"></ul>
+                    <select class="custom-select-native" name="technology" id="technology" aria-label="Tecnología" aria-hidden="true" tabindex="-1">
+                        <option value="javascript" selected>JavaScript</option>
+                        <option value="python">Python</option>
+                        <option value="java">Java</option>
+                        <option value="react">React</option>
+                        <option value="nodejs">Node.js</option>
+                    </select>
+                </div>
+
+                <div class="custom-select" data-select="location">
+                    <button class="custom-select-trigger" type="button" role="combobox" aria-haspopup="listbox" aria-expanded="false" aria-controls="location-options" aria-label="Ubicación">
+                        <span class="custom-select-value"></span>
+                        <svg aria-hidden="true" viewBox="0 0 16 16"><path d="m4 6 4 4 4-4"/></svg>
+                    </button>
+                    <ul class="custom-select-menu" id="location-options" role="listbox" aria-label="Ubicación"></ul>
+                    <select class="custom-select-native" name="location" id="location" aria-label="Ubicación" aria-hidden="true" tabindex="-1">
+                        <option value="remoto" selected>Remoto</option>
+                        <option value="ciudad">Ciudad de México</option>
+                        <option value="guadalajara">Guadalajara</option>
+                    </select>
+                </div>
+
+                <div class="custom-select" data-select="contract-type">
+                    <button class="custom-select-trigger" type="button" role="combobox" aria-haspopup="listbox" aria-expanded="false" aria-controls="contract-type-options" aria-label="Tipo de contrato">
+                        <span class="custom-select-value"></span>
+                        <svg aria-hidden="true" viewBox="0 0 16 16"><path d="m4 6 4 4 4-4"/></svg>
+                    </button>
+                    <ul class="custom-select-menu" id="contract-type-options" role="listbox" aria-label="Tipo de contrato"></ul>
+                    <select class="custom-select-native" name="contract-type" id="contract-type" aria-label="Tipo de contrato" aria-hidden="true" tabindex="-1">
+                        <option value="tiempo-completo" selected>Tiempo completo</option>
+                        <option value="tiempo-parcial">Tiempo parcial</option>
+                        <option value="freelance">Freelance</option>
+                    </select>
+                </div>
+
+                <div class="custom-select" data-select="experience">
+                    <button class="custom-select-trigger" type="button" role="combobox" aria-haspopup="listbox" aria-expanded="false" aria-controls="experience-options" aria-label="Nivel de experiencia">
+                        <span class="custom-select-value"></span>
+                        <svg aria-hidden="true" viewBox="0 0 16 16"><path d="m4 6 4 4 4-4"/></svg>
+                    </button>
+                    <ul class="custom-select-menu" id="experience-options" role="listbox" aria-label="Nivel de experiencia"></ul>
+                    <select class="custom-select-native" name="experience" id="experience" aria-label="Nivel de experiencia" aria-hidden="true" tabindex="-1">
+                        <option value="junior" selected>Junior</option>
+                        <option value="semi-senior">Semi-senior</option>
+                        <option value="senior">Senior</option>
+                    </select>
+                </div>
             </div>
+            <p class="sr-only" id="filter-selected-value" role="status" aria-live="polite"></p>
 
             <h2 id="results-title">Resultados de búsqueda</h2>
 
             <div class="job-list">
-                <article class="job-card">
+                <article class="job-card" data-id="1" data-modalidad="remoto">
                     <div>
                         <h3>Ingeniero de Software</h3>
                         <p class="job-meta">Tech Solutions Inc. | Remoto</p>
                         <p>Buscamos un ingeniero de software con experiencia en desarrollo web y conocimientos en JavaScript, React y Node.js.</p>
                     </div>
-                    <button class="apply-button" type="button">Aplicar</button>
+                    <button class="apply-button apply-job" type="button">Aplicar</button>
                 </article>
 
-                <article class="job-card">
+                <article class="job-card" data-id="2" data-modalidad="ciudad">
                     <div>
                         <h3>Analista de Datos</h3>
                         <p class="job-meta">Data Driven Co. | Ciudad de México</p>
                         <p>Estamos buscando un analista de datos con experiencia en el manejo de grandes conjuntos de datos y herramientas de visualización.</p>
                     </div>
-                    <button class="apply-button" type="button">Aplicar</button>
+                    <button class="apply-button apply-job" type="button">Aplicar</button>
                 </article>
 
-                <article class="job-card">
+                <article class="job-card" data-id="3" data-modalidad="guadalajara">
                     <div>
                         <h3>Desarrollador de Aplicaciones Móviles</h3>
                         <p class="job-meta">Mobile Apps Ltd. | Guadalajara</p>
                         <p>Buscamos un desarrollador de aplicaciones móviles con experiencia en iOS y Android, Swift, Kotlin y desarrollo de interfaces.</p>
                     </div>
-                    <button class="apply-button" type="button">Aplicar</button>
+                    <button class="apply-button apply-job" type="button">Aplicar</button>
                 </article>
 
-                <article class="job-card">
+                <article class="job-card" data-id="4" data-modalidad="remoto">
                     <div>
                         <h3>Ingeniero de DevOps</h3>
                         <p class="job-meta">Cloud Services SA | Remoto</p>
                         <p>Buscamos experiencia en infraestructura en la nube, automatización de procesos y herramientas de integración continua.</p>
                     </div>
-                    <button class="apply-button" type="button">Aplicar</button>
+                    <button class="apply-button apply-job" type="button">Aplicar</button>
                 </article>
             </div>
 
@@ -109,6 +161,7 @@
     <footer>
         <p>&copy; 2026 DevJobs. Todos los derechos reservados.</p>
     </footer>
-    <script src="../../public/js/main.js"></script>
+    <script type="module" src="../../public/js/main.js"></script>
+    <script type="module" src="../../public/js/empleos.js"></script>
 </body>
 </html>
