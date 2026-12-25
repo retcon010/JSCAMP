@@ -1,0 +1,102 @@
+.jobs-page {
+  --jobs-surface: var(--color-main);
+  --jobs-panel: var(--btn-secondary);
+  --jobs-border: var(--color-border);
+  --jobs-text: var(--text-color);
+  --jobs-muted: var(--text-muted);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--jobs-surface);
+  color: var(--jobs-text);
+}
+
+.jobs-page > .jobs-main {
+  display: flex;
+  flex: 1 0 auto;
+  flex-direction: column;
+}
+
+.jobs-page .jobs-content {
+  width: min(100% - 48px, 980px);
+}
+
+.jobs-page .job-filters > select {
+  min-height: 42px;
+  padding: 0 34px 0 13px;
+  border: 1px solid var(--jobs-border);
+  border-radius: 8px;
+  background: var(--jobs-panel);
+  color: var(--jobs-text);
+  font: inherit;
+  font-size: 0.82rem;
+}
+
+.jobs-page .job-card h3 a {
+  color: inherit;
+}
+
+.jobs-page .job-card h3 a:hover,
+.jobs-page .job-card h3 a:focus-visible {
+  color: var(--color-primary);
+  text-decoration: underline;
+}
+
+.jobs-page .technology-filter summary span {
+  margin-left: 8px;
+  color: var(--color-primary);
+}
+
+.jobs-page .technology-filter fieldset {
+  max-height: min(60vh, 360px);
+  overflow: auto;
+}
+
+.jobs-page .apply-button:disabled,
+.jobs-page .btn-apply:disabled {
+  background: var(--color-secondary);
+  cursor: default;
+}
+
+.react-avatar {
+  display: grid;
+  width: 36px;
+  height: 36px;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--color-primary);
+  color: white;
+  font-weight: 700;
+}
+
+.jobs-page .job-detail-main {
+  flex: 1 0 auto;
+}
+
+.jobs-page footer {
+  margin-top: auto;
+}
+
+body.dark-mode .jobs-page {
+  --jobs-surface: #111827;
+  --jobs-panel: #1f2937;
+  --jobs-border: #374151;
+  --jobs-text: #f3f4f6;
+  --jobs-muted: #9ca3af;
+  --color-main: #111827;
+  --btn-secondary: #1f2937;
+  --color-border: #374151;
+  --text-color: #f3f4f6;
+  --text-muted: #9ca3af;
+}
+
+@media (max-width: 720px) {
+  .jobs-page .jobs-content {
+    width: min(100% - 28px, 980px);
+  }
+
+  .jobs-page .user-actions .btn-secondary,
+  .jobs-page .user-actions .btn-primary {
+    display: none;
+  }
+}
