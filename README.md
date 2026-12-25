@@ -1,22 +1,29 @@
-JSCAMP: es un bootcamp creado por MiduDev donde yo Crearé mi propia web con tecnologías actuales
+# JSCAMP
 
-## Desplegar con Netlify Drop
+El repositorio contiene dos versiones independientes de DevJobs:
 
-El proyecto es estático y no necesita instalar dependencias ni ejecutar una compilación.
+- `vanilla/`: versión original con HTML, CSS y JavaScript.
+- `react/`: copia actual hecha con React, Vite y SWC; incluye su catálogo y recursos estáticos.
 
-1. Sube la carpeta raíz del proyecto a Netlify Drop. Debe incluir `index.html`, `public/` y `views/`.
-2. No subas únicamente `public/`: las páginas de empleos y detalles y sus datos están en `views/`.
-3. La entrada de la raíz redirige a `public/index.html`.
+## Ejecutar la versión original
 
-[url](https://gleaming-gecko-0e0ac7.netlify.app)
+Desde PowerShell:
 
-## Variante React + Vite
+```powershell
+cd vanilla
+python -m http.server 8000
+```
 
-La versión original sigue disponible en la raíz y no depende de esta copia. La web completa en `react-vite/` usa React, Vite y SWC; incluye inicio, listado de empleos, detalles, catálogo, estilos e imágenes dentro de esa carpeta.
+Abre `http://localhost:8000`.
 
-1. Instala Node.js 20.19+ o 22.12+.
-2. Ejecuta `cd react-vite` y `npm install`.
-3. Ejecuta `npm run dev` para iniciar el servidor local.
-4. Ejecuta `npm run build` para generar la versión de producción en `react-vite/dist/`.
+## Ejecutar la versión React
 
-La copia React mantiene búsqueda, filtros combinables, paginación y páginas de detalle. Sus datos están en `react-vite/src/data/jobs.json` y sus recursos estáticos en `react-vite/public/`.
+Necesitas Node.js 20.19+ o 22.12+. Desde PowerShell:
+
+```powershell
+cd react
+npm install
+npm run dev
+```
+
+Abre la URL local que muestre Vite. Para compilar la versión React, ejecuta `npm run build` dentro de `react/`; el resultado queda en `react/dist/`.
