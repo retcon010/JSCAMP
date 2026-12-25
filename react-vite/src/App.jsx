@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react'
-import jobsCatalog from '../../views/layouts/jobList.json'
+import jobsCatalog from './data/jobs.json'
 
 const RESULTS_PER_PAGE = 4
 
@@ -51,19 +51,19 @@ function getSearchableText(job) {
   ].join(' '))
 }
 
-function Header({ isDark, onToggleTheme }) {
+export function Header({ isDark, onToggleTheme }) {
   return (
     <header className="site-header">
       <div className="logo">
         <img className="logito" src="/img/code.svg" alt="" />
-        <a href="./">DevJobs</a>
+        <a href="./index.html">DevJobs</a>
       </div>
       <nav aria-label="Navegación principal">
         <ul>
-          <li><a href="#job-search">Buscar</a></li>
-          <li><a href="./">Empleos</a></li>
-          <li><a href="#results-title">Empresas</a></li>
-          <li><a href="#results-title">Salarios</a></li>
+          <li><a href="./empleos.html#job-search">Buscar</a></li>
+          <li><a href="./empleos.html">Empleos</a></li>
+          <li><a href="./index.html#companies">Empresas</a></li>
+          <li><a href="./empleos.html">Salarios</a></li>
         </ul>
       </nav>
       <div className="user-actions">
@@ -88,7 +88,7 @@ function JobCard({ job, onApply, isApplied }) {
   return (
     <article className="job-card">
       <div>
-        <h3><a href={`?id=${encodeURIComponent(job.id)}`}>{job.titulo}</a></h3>
+        <h3><a href={`./detalles.html?id=${encodeURIComponent(job.id)}`}>{job.titulo}</a></h3>
         <p className="job-meta">{job.empresa} | {job.ubicacion}</p>
         <p>{job.descripcion}</p>
       </div>
@@ -121,7 +121,7 @@ function JobDetails({ job, onApply, isApplied }) {
     <main className="jobs-main job-detail-main">
       <article className="job-detail-container">
         <nav className="breadcrumb" aria-label="Ruta de navegación">
-          <a href="./">Empleos</a>
+          <a href="./empleos.html">Empleos</a>
           <span aria-hidden="true">/</span>
           <span aria-current="page">{job.titulo}</span>
         </nav>
@@ -153,7 +153,7 @@ function JobDetails({ job, onApply, isApplied }) {
 
 function App() {
   const [jobs] = useState(() => shuffle(jobsCatalog))
-  const [search, setSearch] = useState('')
+  const [search, setSearch] = useState(() => new URLSearchParams(window.location.search).get('q') || '')
   const [location, setLocation] = useState('')
   const [experience, setExperience] = useState('')
   const [technologies, setTechnologies] = useState([])

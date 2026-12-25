@@ -1,3 +1,13 @@
+.home-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.home-page > main {
+  flex: 1;
+}
+
 .jobs-page {
   --jobs-surface: var(--color-main);
   --jobs-panel: var(--btn-secondary);

@@ -1,0 +1,296 @@
+/* Distribución y tamaño de la cabecera. */
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 1rem 1.5rem;
+    align-items: center;
+    background-color: var(--color-main);
+    min-height: 80px;
+}
+
+/* Cabecera compartida por inicio, empleos y detalles. */
+.site-header {
+    min-height: 64px;
+    padding: 0.65rem 1.5rem;
+    border-bottom: 1px solid var(--color-border);
+    background-color: var(--color-main);
+    color: var(--text-color);
+}
+
+.site-header .logo {
+    font-size: 1.15rem;
+}
+
+.site-header .logito {
+    width: 38px;
+    height: 38px;
+    padding: 7px;
+}
+
+.site-header nav ul {
+    gap: 1.8rem;
+    font-size: 0.85rem;
+}
+
+.site-header .btn-primary,
+.site-header .btn-secondary {
+    padding: 0.55rem 0.9rem;
+    font-size: 0.78rem;
+}
+
+.site-header .theme-toggle {
+    width: 34px;
+    height: 34px;
+    font-size: 1rem;
+}
+
+/* Enlaces horizontales de navegación. */
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 2.5rem;
+    font-size: 1rem;
+    color: var(--color-neutral);
+}
+
+nav a {
+    position: relative;
+    color: inherit;
+    transition: color 0.2s ease;
+}
+
+nav a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: -6px;
+    height: 2px;
+    background-color: var(--color-primary);
+    transform: scaleX(0);
+    transform-origin: center;
+    transition: transform 0.2s ease;
+}
+
+nav a:hover,
+nav a:focus-visible {
+    color: var(--color-primary);
+}
+
+nav a:hover::after,
+nav a:focus-visible::after {
+    transform: scaleX(1);
+}
+
+/* Marca de la aplicación: icono y nombre. */
+.logo {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.logito {
+    background-color: var(--color-primary);
+    width: 52px;
+    height: 52px;
+    padding: 10px;
+    border-radius: 7px;
+}
+
+/* Botones de acciones del usuario y sus estados hover. */
+.btn-primary{
+    background-color: var(--btn-secondary);
+    color: black;
+    border: 1px solid transparent;
+    padding: 0.75rem 1.2rem;
+    font-size: 0.95rem;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.btn-secondary {
+    background-color: var(--color-primary);
+    color: white;
+    border: none;
+    padding: 0.75rem 1.2rem;
+    font-size: 0.95rem;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.user-actions {
+    display: flex;
+    gap: 1rem;
+}
+
+.btn-secondary:hover {
+    background-color: var(--color-secondary);
+    color: white;
+    transform: translateY(-1px);
+}
+
+.btn-primary:hover {
+    background-color: var(--color-primary);
+    color: white;
+    transform: translateY(-1px);
+}
+
+.btn-primary:focus-visible,
+.btn-secondary:focus-visible {
+    outline: 3px solid var(--color-tertiary);
+    outline-offset: 3px;
+}
+
+/* Botón circular que alterna entre modo claro y oscuro. */
+.theme-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    padding: 0;
+    line-height: 1;
+    border: 1px solid var(--btn-secondary);
+    border-radius: 50%;
+    background-color: var(--color-main);
+    color: var(--color-neutral);
+    font-size: 1.25rem;
+    cursor: pointer;
+}
+
+.theme-toggle span {
+    display: block;
+    line-height: 1;
+    transform: translateY(-1px);
+}
+
+.theme-toggle:hover {
+    background-color: var(--btn-secondary);
+}
+
+/* En modo oscuro se reemplazan las variables de superficie y texto. */
+body.dark-mode {
+    --color-main: #111827;
+    --btn-secondary: #243244;
+    --color-border: #2B3B4D;
+    --text-color: #E5E7EB;
+    --text-muted: #B7C3D0;
+    --bg-color: #08111D;
+}
+
+body.dark-mode header,
+body.dark-mode main,
+body.dark-mode footer,
+body.dark-mode .benefits,
+body.dark-mode .search-form {
+    background-color: var(--color-main);
+}
+
+body.dark-mode nav ul,
+body.dark-mode .logo,
+body.dark-mode .benefits h2,
+body.dark-mode .benefit-card h3,
+body.dark-mode .theme-toggle {
+    color: var(--text-color);
+}
+
+body.dark-mode .btn-primary,
+body.dark-mode .btn-secondary {
+    color: var(--text-color);
+}
+
+body.dark-mode .btn-secondary {
+    color: white;
+}
+
+/* En móvil el logo y las acciones ocupan la primera fila; los enlaces bajan. */
+@media (max-width: 720px) {
+    header.site-header {
+        display: grid;
+        grid-template-columns: 1fr auto;
+        gap: 14px;
+        min-height: auto;
+        padding: 0.85rem 1rem;
+    }
+
+    header.site-header nav {
+        grid-column: 1 / -1;
+        grid-row: 2;
+        width: 100%;
+    }
+
+    header.site-header nav ul {
+        justify-content: center;
+        gap: 1.25rem;
+        flex-wrap: wrap;
+        font-size: 0.85rem;
+    }
+
+    header.site-header .logo {
+        font-size: 1.15rem;
+    }
+
+    header.site-header .logito {
+        width: 40px;
+        height: 40px;
+        padding: 7px;
+    }
+
+    header.site-header .user-actions {
+        justify-content: flex-end;
+        gap: 0.5rem;
+    }
+
+    header.site-header .btn-primary,
+    header.site-header .btn-secondary {
+        padding: 0.55rem 0.7rem;
+        font-size: 0.75rem;
+    }
+
+    header.site-header .theme-toggle {
+        width: 36px;
+        height: 36px;
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    header.site-header {
+        grid-template-columns: 1fr;
+    }
+
+    header.site-header .user-actions {
+        justify-content: flex-start;
+        flex-wrap: wrap;
+    }
+
+    header.site-header nav {
+        grid-row: 3;
+    }
+
+    header.site-header nav ul {
+        justify-content: flex-start;
+        gap: 0.9rem 1.1rem;
+    }
+}
+
+/* Ajustes específicos del inicio para evitar desbordamientos del hero móvil. */
+@media (max-width: 720px) {
+    .home-page .hero-content {
+        width: 100%;
+        padding: 0 16px;
+    }
+
+    .home-page .hero-content h1 {
+        font-size: 2rem;
+    }
+
+    .home-page .search-form {
+        max-width: 100%;
+    }
+}
