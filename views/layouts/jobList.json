@@ -98,5 +98,181 @@
       "Manejo de Linux, redes y prácticas de seguridad en la nube."
     ],
     "acercaEmpresa": "Cloud Services SA diseña y opera plataformas en la nube para organizaciones que necesitan servicios digitales confiables y escalables."
+  },
+  {
+    "id": 5,
+    "titulo": "Desarrollador Backend",
+    "empresa": "Nube Creativa",
+    "ubicacion": "Remoto",
+    "descripcion": "Desarrolla servicios y APIs para productos digitales de alto tráfico.",
+    "data": { "technology": ["Node.js", "JavaScript", "SQL"], "modalidad": "Remoto", "nivel": "Intermedio" },
+    "responsabilidades": ["Diseñar y mantener APIs REST.", "Optimizar consultas y servicios."],
+    "requisitos": ["Experiencia con Node.js y SQL.", "Conocimiento de pruebas automatizadas."],
+    "acercaEmpresa": "Nube Creativa crea plataformas digitales para empresas de Latinoamérica."
+  },
+  {
+    "id": 6,
+    "titulo": "Ingeniero de Calidad de Software",
+    "empresa": "Calidad Digital",
+    "ubicacion": "Ciudad de México",
+    "descripcion": "Automatiza pruebas y colabora con desarrollo para asegurar entregas confiables.",
+    "data": { "technology": ["Python", "JavaScript"], "modalidad": "Híbrido", "nivel": "Junior" },
+    "responsabilidades": ["Crear planes de prueba.", "Automatizar pruebas de regresión."],
+    "requisitos": ["Conocimientos de programación.", "Atención al detalle y comunicación."],
+    "acercaEmpresa": "Calidad Digital acompaña a equipos de producto en la entrega de software confiable."
+  },
+  {
+    "id": 7,
+    "titulo": "Diseñador UX/UI",
+    "empresa": "Píxel Estudio",
+    "ubicacion": "Guadalajara",
+    "descripcion": "Diseña experiencias accesibles a partir de investigación y pruebas con usuarios.",
+    "data": { "technology": ["Figma", "JavaScript"], "modalidad": "Híbrido", "nivel": "Intermedio" },
+    "responsabilidades": ["Crear prototipos y sistemas de diseño.", "Validar flujos con usuarios."],
+    "requisitos": ["Experiencia con diseño de interfaces.", "Conocimientos de accesibilidad."],
+    "acercaEmpresa": "Píxel Estudio desarrolla productos digitales centrados en las personas."
+  },
+  {
+    "id": 8,
+    "titulo": "Ingeniero de Datos",
+    "empresa": "Datos Abiertos",
+    "ubicacion": "Remoto",
+    "descripcion": "Construye procesos de datos escalables para análisis y productos internos.",
+    "data": { "technology": ["Python", "SQL"], "modalidad": "Remoto", "nivel": "Senior" },
+    "responsabilidades": ["Desarrollar pipelines de datos.", "Monitorear calidad y disponibilidad."],
+    "requisitos": ["Experiencia con Python y SQL.", "Conocimientos de modelado de datos."],
+    "acercaEmpresa": "Datos Abiertos ayuda a organizaciones a convertir información en decisiones."
+  },
+  {
+    "id": 9,
+    "titulo": "Especialista en Seguridad Cloud",
+    "empresa": "Nexo Seguro",
+    "ubicacion": "Ciudad de México",
+    "descripcion": "Mejora la seguridad de infraestructura y servicios desplegados en la nube.",
+    "data": { "technology": ["AWS", "Kubernetes", "Docker"], "modalidad": "Híbrido", "nivel": "Senior" },
+    "responsabilidades": ["Revisar configuraciones de nube.", "Definir controles y alertas."],
+    "requisitos": ["Experiencia en seguridad cloud.", "Conocimientos de contenedores y redes."],
+    "acercaEmpresa": "Nexo Seguro protege servicios digitales de organizaciones en crecimiento."
+  },
+  {
+    "id": 10,
+    "titulo": "Desarrollador Android",
+    "empresa": "Móvil Uno",
+    "ubicacion": "Guadalajara",
+    "descripcion": "Implementa funcionalidades móviles nativas para aplicaciones de consumo.",
+    "data": { "technology": ["Kotlin", "Java"], "modalidad": "Híbrido", "nivel": "Intermedio" },
+    "responsabilidades": ["Desarrollar pantallas y flujos móviles.", "Colaborar en revisiones de código."],
+    "requisitos": ["Conocimientos de Kotlin.", "Experiencia integrando APIs."],
+    "acercaEmpresa": "Móvil Uno crea aplicaciones para conectar servicios con sus usuarios."
+  },
+  {
+    "id": 11,
+    "titulo": "Desarrollador Frontend Vue",
+    "empresa": "Interfaz Viva",
+    "ubicacion": "Remoto",
+    "descripcion": "Construye interfaces web rápidas, accesibles y adaptables a distintos dispositivos.",
+    "data": { "technology": ["JavaScript", "Vue", "CSS"], "modalidad": "Remoto", "nivel": "Junior" },
+    "responsabilidades": ["Implementar componentes de interfaz.", "Mejorar accesibilidad y rendimiento."],
+    "requisitos": ["Bases sólidas de JavaScript.", "Conocimientos de HTML y CSS."],
+    "acercaEmpresa": "Interfaz Viva diseña experiencias web para productos digitales."
+  },
+  {
+    "id": 12,
+    "titulo": "Desarrollador Java",
+    "empresa": "Código Central",
+    "ubicacion": "Ciudad de México",
+    "descripcion": "Mantiene aplicaciones empresariales y desarrolla nuevos servicios backend.",
+    "data": { "technology": ["Java", "SQL"], "modalidad": "Híbrido", "nivel": "Senior" },
+    "responsabilidades": ["Desarrollar servicios de negocio.", "Dar soporte a aplicaciones existentes."],
+    "requisitos": ["Experiencia con Java y SQL.", "Conocimiento de APIs REST."],
+    "acercaEmpresa": "Código Central crea sistemas empresariales para distintos sectores."
+  },
+  {
+    "id": 13,
+    "titulo": "Ingeniero de Plataforma Cloud",
+    "empresa": "Horizonte Cloud",
+    "ubicacion": "Remoto",
+    "descripcion": "Automatiza infraestructura y herramientas para equipos de desarrollo.",
+    "data": { "technology": ["AWS", "Docker", "Kubernetes"], "modalidad": "Remoto", "nivel": "Intermedio" },
+    "responsabilidades": ["Mantener plataformas de despliegue.", "Automatizar infraestructura."],
+    "requisitos": ["Experiencia con contenedores.", "Conocimientos de servicios cloud."],
+    "acercaEmpresa": "Horizonte Cloud facilita operaciones confiables para productos digitales."
+  },
+  {
+    "id": 14,
+    "titulo": "Analista de Inteligencia de Negocio",
+    "empresa": "Métrica Clara",
+    "ubicacion": "Guadalajara",
+    "descripcion": "Transforma datos de negocio en reportes y tableros para los equipos.",
+    "data": { "technology": ["Power BI", "SQL", "Python"], "modalidad": "Híbrido", "nivel": "Junior" },
+    "responsabilidades": ["Preparar reportes y tableros.", "Analizar tendencias de negocio."],
+    "requisitos": ["Conocimientos de SQL.", "Interés por visualización de datos."],
+    "acercaEmpresa": "Métrica Clara desarrolla soluciones de analítica para empresas."
+  },
+  {
+    "id": 15,
+    "titulo": "Desarrollador iOS",
+    "empresa": "Nativo Labs",
+    "ubicacion": "Remoto",
+    "descripcion": "Crea y mantiene funcionalidades para aplicaciones iOS.",
+    "data": { "technology": ["Swift"], "modalidad": "Remoto", "nivel": "Intermedio" },
+    "responsabilidades": ["Desarrollar componentes móviles.", "Mejorar estabilidad y rendimiento."],
+    "requisitos": ["Experiencia con Swift.", "Conocimiento de integración con APIs."],
+    "acercaEmpresa": "Nativo Labs construye aplicaciones móviles para servicios digitales."
+  },
+  {
+    "id": 16,
+    "titulo": "Desarrollador Full Stack",
+    "empresa": "Producto Norte",
+    "ubicacion": "Ciudad de México",
+    "descripcion": "Participa en el desarrollo de funcionalidades desde la interfaz hasta la API.",
+    "data": { "technology": ["JavaScript", "React", "Node.js"], "modalidad": "Híbrido", "nivel": "Intermedio" },
+    "responsabilidades": ["Desarrollar funcionalidades de producto.", "Colaborar con diseño y QA."],
+    "requisitos": ["Experiencia con JavaScript.", "Conocimientos de frontend y backend."],
+    "acercaEmpresa": "Producto Norte desarrolla herramientas digitales para equipos de trabajo."
+  },
+  {
+    "id": 17,
+    "titulo": "Ingeniero de Confiabilidad del Sitio",
+    "empresa": "Alta Disponibilidad",
+    "ubicacion": "Remoto",
+    "descripcion": "Mejora la observabilidad y disponibilidad de servicios en producción.",
+    "data": { "technology": ["AWS", "Docker", "Python"], "modalidad": "Remoto", "nivel": "Senior" },
+    "responsabilidades": ["Automatizar tareas operativas.", "Analizar incidentes y prevenir recurrencias."],
+    "requisitos": ["Experiencia operando servicios.", "Conocimientos de scripting y monitoreo."],
+    "acercaEmpresa": "Alta Disponibilidad opera plataformas digitales de misión crítica."
+  },
+  {
+    "id": 18,
+    "titulo": "Desarrollador de APIs",
+    "empresa": "Puente Digital",
+    "ubicacion": "Guadalajara",
+    "descripcion": "Diseña APIs seguras y documentadas para integrar servicios.",
+    "data": { "technology": ["Java", "Node.js", "SQL"], "modalidad": "Híbrido", "nivel": "Junior" },
+    "responsabilidades": ["Implementar endpoints.", "Documentar contratos de API."],
+    "requisitos": ["Bases de programación backend.", "Conocimientos de bases de datos."],
+    "acercaEmpresa": "Puente Digital conecta productos y servicios mediante software."
+  },
+  {
+    "id": 19,
+    "titulo": "Ingeniero de Machine Learning",
+    "empresa": "Aprendizaje Automático",
+    "ubicacion": "Ciudad de México",
+    "descripcion": "Prepara datos y despliega modelos de aprendizaje automático.",
+    "data": { "technology": ["Python", "TensorFlow", "SQL"], "modalidad": "Híbrido", "nivel": "Senior" },
+    "responsabilidades": ["Preparar datos para modelos.", "Evaluar y desplegar soluciones."],
+    "requisitos": ["Experiencia con Python.", "Conocimientos de estadística y ML."],
+    "acercaEmpresa": "Aprendizaje Automático crea productos basados en datos e inteligencia artificial."
+  },
+  {
+    "id": 20,
+    "titulo": "Especialista de Soporte Técnico",
+    "empresa": "Atención Digital",
+    "ubicacion": "Remoto",
+    "descripcion": "Ayuda a clientes y equipos internos a resolver incidencias técnicas.",
+    "data": { "technology": ["Linux", "SQL"], "modalidad": "Remoto", "nivel": "Junior" },
+    "responsabilidades": ["Investigar y documentar incidencias.", "Escalar problemas al equipo técnico."],
+    "requisitos": ["Conocimientos básicos de Linux.", "Habilidad de atención y comunicación."],
+    "acercaEmpresa": "Atención Digital ofrece soporte para plataformas tecnológicas."
   }
 ]

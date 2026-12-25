@@ -3,7 +3,8 @@ import { renderJob, showDetailsError } from './job-details-view.js'
 const mainContainer = document.querySelector('main')
 const jobId = Number(new URLSearchParams(window.location.search).get('id'))
 
-fetch('./jobList.json')
+// Cada URL usa el ID de la oferta para encontrar su registro en el catálogo compartido.
+fetch('./jobList.json?v=2')
 	.then(response => {
 		if (!response.ok) {
 			throw new Error(`No se pudo cargar la lista de empleos (${response.status}).`)

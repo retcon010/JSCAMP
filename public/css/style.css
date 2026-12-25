@@ -10,4 +10,4 @@
 
 /* 3. Estilos específicos de páginas */
 @import url('pages/main.css?v=3');
-@import url('pages/empleos.css');
+@import url('pages/empleos.css?v=4');
