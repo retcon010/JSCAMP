@@ -1,16 +1,12 @@
 import { useState } from 'react'
-import { Header } from './App.jsx'
+import Footer from './components/footer.jsx'
+import Header from './components/header.jsx'
+import useTheme from './hooks/useTheme.js'
 
+// Portada y buscador inicial; la consulta se envía al listado de empleos por URL.
 function Home() {
   const [search, setSearch] = useState('')
-  const [isDark, setIsDark] = useState(() => document.body.classList.contains('dark-mode'))
-
-  function toggleTheme() {
-    setIsDark(current => {
-      document.body.classList.toggle('dark-mode', !current)
-      return !current
-    })
-  }
+  const { isDark, toggleTheme } = useTheme()
 
   function submitSearch(event) {
     event.preventDefault()
@@ -86,9 +82,7 @@ function Home() {
           </div>
         </section>
       </main>
-      <footer>
-        <p>&copy; 2026 DevJobs. Todos los derechos reservados.</p>
-      </footer>
+      <Footer />
     </div>
   )
 }

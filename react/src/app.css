@@ -1,3 +1,4 @@
+/* Ajustes propios de React sobre los estilos compartidos que usa la copia vanilla. */
 .home-page {
   min-height: 100vh;
   display: flex;

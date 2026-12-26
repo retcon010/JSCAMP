@@ -1,3 +1,4 @@
+// Construye la ficha de empleo con nodos y textContent para no interpretar datos como HTML.
 function createElement(tagName, text, className) {
 	const element = document.createElement(tagName)
 	if (className) {

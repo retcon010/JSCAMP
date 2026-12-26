@@ -1,3 +1,4 @@
+// Avatar encapsulado: valida la URL de imagen y muestra iniciales si no carga.
 class DevJobsAvatarElement extends HTMLElement {
 	static get observedAttributes() {
 		return ['src', 'alt']
@@ -64,6 +65,7 @@ class DevJobsAvatarElement extends HTMLElement {
 		image.decoding = 'async'
 		image.referrerPolicy = 'no-referrer'
 
+		// El texto alternativo también sirve para crear una insignia de iniciales.
 		const fallback = document.createElement('span')
 		fallback.className = 'fallback'
 		fallback.setAttribute('aria-hidden', 'true')
